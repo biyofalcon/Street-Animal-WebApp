@@ -19,7 +19,25 @@ for folder in ["uploads/photos", "uploads/resumes", "uploads/references"]:
 st.markdown("""
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto:wght@400&display=swap');
-
+/* Sağ üstteki GitHub ikonu ve 'Deploy' butonunu gizler */
+    .stAppToolbar {
+        display: none !important;
+    }
+    
+    /* Sağ üstteki üç nokta (Menu) butonunu gizler */
+    #MainMenu {
+        visibility: hidden;
+    }
+    
+    /* Alttaki 'Made with Streamlit' yazısını gizler */
+    footer {
+        visibility: hidden;
+    }
+    
+    /* Header'daki boşluğu temizler */
+    header {
+        visibility: hidden;
+    }
     /* Hide Sidebar completely */
     [data-testid="stSidebar"] { display: none; }
 
