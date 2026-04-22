@@ -1,0 +1,13 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+.venv/
+
+# Streamlit/App stuff
+.streamlit/config.toml
+animals.db
+uploads/
+
+# OS stuff
+.DS_Store
+Thumbs.db
